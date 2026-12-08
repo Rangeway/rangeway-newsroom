@@ -1,19 +1,19 @@
-# Rangeway Energy Newsroom
+# Current Mile Newsroom
 # Jekyll configuration for GitHub Pages
 
 # Site settings
-title: Rangeway Newsroom
-description: "Stories, announcements, and media resources from Rangeway, a hospitality-first EV charging network in development."
-url: "https://newsroom.rangeway.co"
+title: Current Mile Newsroom
+description: "Stories, announcements, and media resources from Current Mile, a hospitality-first EV charging network in development."
+url: "https://newsroom.currentmile.com"
 baseurl: ""
-asset_version: "2026-10-01-media-kit"
+asset_version: "2027-01-01-current-mile"
 
 # Organization info
 organization:
-  name: Rangeway
-  tagline: "Travel farther. Stop better."
-  main_site: "https://rangeway.co"
-  email: media@rangeway.co
+  name: Current Mile
+  tagline: "Rest well. Leave charged."
+  main_site: "https://currentmile.com"
+  email: media@currentmile.com
   phone: "(650) 420-6300"
 
 # Social media

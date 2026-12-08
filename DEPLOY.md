@@ -1,7 +1,13 @@
-# Deploy & Ops — Rangeway Newsroom
+# Deploy & Ops: Current Mile Newsroom
 
-The Newsroom is served by Nginx at https://newsroom.rangeway.co from
-/var/www/rangeway-newsroom on the Rangeway VPS (72.60.71.39).
+The Newsroom is served by Nginx at https://newsroom.currentmile.com from
+/var/www/rangeway-newsroom on the Rangeway VPS (72.60.71.39). The old
+host, newsroom.rangeway.co, permanently redirects every path to the new one.
+
+Domain change (January 2027): `ops/newsroom-domain-step1-add-currentmile.sh`
+adds the new host and certificate once DNS points at the VPS, and
+`ops/newsroom-domain-step2-redirect-rangeway.sh` turns on the redirect after the
+rebrand is merged.
 
 ## Publishing
 
