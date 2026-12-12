@@ -18,6 +18,7 @@ organization:
 
 # Field Notes newsletter signup (provider: buttondown or brevo)
 newsletter:
+  archive: false  # Field Notes section stays hidden until the January 1 rebrand
   provider: buttondown
   buttondown_user: rangeway
   brevo_form_action: ""
@@ -52,7 +53,7 @@ collections:
     output: true
     permalink: /case-studies/:title/
   field_notes:
-    output: true
+    output: false
     permalink: /fieldnotes/:name/
 
 # Defaults
@@ -81,6 +82,7 @@ defaults:
 
 # Exclude from build
 exclude:
+  - fieldnotes/index.html
   - Gemfile
   - Gemfile.lock
   - Gemfile.lock
