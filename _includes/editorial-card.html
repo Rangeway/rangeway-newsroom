@@ -5,5 +5,5 @@
   {% include editorial-meta.html item=item category=include.category %}
   <h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3>
   {% if summary %}<p class="summary">{{ summary | strip_html | truncatewords: 35 }}</p>{% endif %}
-  <a class="text-link" href="{{ item.url | relative_url }}">Read {% if include.category == 'Stories' %}story{% elsif include.category == 'Case studies' %}case study{% else %}announcement{% endif %} <span aria-hidden="true">↗</span></a>
+  <a class="text-link" href="{{ item.url | relative_url }}">Read {% if include.category == 'Stories' %}story{% elsif include.category == 'Case studies' %}case study{% elsif include.category == 'Field Notes' %}issue{% else %}announcement{% endif %} <span aria-hidden="true">↗</span></a>
 </article>
