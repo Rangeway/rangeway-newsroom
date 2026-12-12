@@ -18,6 +18,7 @@ organization:
 
 # Field Notes newsletter signup (provider: buttondown or brevo)
 newsletter:
+  archive: true
   provider: brevo
   buttondown_user: rangeway
   brevo_form_action: "https://fec51b97.sibforms.com/serve/MUIFAHY2SNJDSFzffqpsGmQE5qXFdLnU86kZv-5WivLPaSbI7mr2knog1d5EE2iuKsP65Lj9ycZYUdTauytAxJ3gGH86R8zyH5AOK4wy9nBXM_b3UtTx9OJEGaEpTrUdWUqJu2ymA6aESGsahIuxbz0VpqAq0nGJPYzgPYdgFK8cmxohDs0TtGpZ_-wM-SDa53JCbk0IGP8gKfUCNQ=="
