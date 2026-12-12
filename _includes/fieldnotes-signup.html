@@ -27,8 +27,13 @@
       var button = form.querySelector('button');
       var status = form.querySelector('[data-status]');
       button.disabled = true;
-      fetch(form.action, { method: 'POST', body: new FormData(form) })
-        .then(function (response) { return response.json(); })
+      // Brevo answers a saved signup with a redirect to the form's confirmation page,
+      // so a redirect (opaque with redirect: 'manual') counts as success.
+      fetch(form.action, { method: 'POST', body: new FormData(form), redirect: 'manual' })
+        .then(function (response) {
+          if (response.type === 'opaqueredirect') return { success: true };
+          return response.json();
+        })
         .then(function (result) {
           if (result && result.success) { window.location.href = form.getAttribute('data-success'); return; }
           throw new Error('not saved');
