@@ -1,0 +1,31 @@
+{% assign fn = site.field_notes %}
+{% assign fn_id = include.compact | default: 'page' %}
+<section class="fieldnotes-signup{% if include.compact %} fieldnotes-signup--compact{% else %} wrap{% endif %}" aria-labelledby="fieldnotes-signup-{{ fn_id }}">
+  <div class="fieldnotes-signup__copy">
+    <span class="eyebrow">The {{ site.organization.name }} newsletter</span>
+    <h2 id="fieldnotes-signup-{{ fn_id }}">{% if include.compact %}Get the next issue{% else %}Subscribe to Field Notes{% endif %}</h2>
+    <p>Company updates and progress reports, sent when there's something worth sharing.</p>
+  </div>
+  {% if fn.provider == 'brevo' and fn.brevo_form_action != '' %}
+  <form class="fieldnotes-signup__form" action="{{ fn.brevo_form_action }}" method="post">
+    <label for="fieldnotes-email-{{ fn_id }}">Email address</label>
+    <div class="fieldnotes-signup__row">
+      <input type="email" name="EMAIL" id="fieldnotes-email-{{ fn_id }}" required autocomplete="email" placeholder="you@example.com">
+      <button type="submit">Subscribe</button>
+    </div>
+    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="fieldnotes-signup__trap">
+    <input type="hidden" name="locale" value="en">
+    <small>We'll send a confirmation email first. Unsubscribe anytime.</small>
+  </form>
+  {% else %}
+  <form class="fieldnotes-signup__form" action="https://buttondown.com/api/emails/embed-subscribe/{{ fn.buttondown_user }}" method="post">
+    <label for="fieldnotes-email-{{ fn_id }}">Email address</label>
+    <div class="fieldnotes-signup__row">
+      <input type="email" name="email" id="fieldnotes-email-{{ fn_id }}" required autocomplete="email" placeholder="you@example.com">
+      <button type="submit">Subscribe</button>
+    </div>
+    <input type="hidden" name="embed" value="1">
+    <small>We'll send a confirmation email first. Unsubscribe anytime.</small>
+  </form>
+  {% endif %}
+</section>
