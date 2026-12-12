@@ -1,0 +1,12 @@
+---
+layout: default
+title: Field Notes
+description: "Field Notes is the newsletter from the team building a hospitality-first EV charging network. Read every issue and subscribe."
+permalink: /fieldnotes/
+---
+{% assign issues = site.field_notes | sort: 'date' | reverse %}
+<div class="archive-head wrap"><span class="eyebrow">The newsletter</span><h1>Field Notes<span class="amber-dot">.</span></h1><p>Company updates, progress reports and the occasional deep dive from {{ site.organization.name }}.</p></div>
+{% include fieldnotes-signup.html %}
+<section class="latest wrap" aria-label="All issues"><div class="section-heading"><h2>Every issue</h2></div><div class="story-grid">
+{% for item in issues %}{% if item.date <= site.time %}{% include editorial-card.html item=item category='Field Notes' %}{% endif %}{% endfor %}
+</div></section>

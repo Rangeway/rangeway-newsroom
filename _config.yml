@@ -16,6 +16,12 @@ organization:
   email: media@currentmile.com
   phone: "(650) 420-6300"
 
+# Field Notes newsletter signup (provider: buttondown or brevo)
+newsletter:
+  provider: brevo
+  buttondown_user: rangeway
+  brevo_form_action: ""
+
 # Social media
 social:
   twitter: "https://x.com/CurrentMileEV"
@@ -45,6 +51,9 @@ collections:
   case_studies:
     output: true
     permalink: /case-studies/:title/
+  field_notes:
+    output: true
+    permalink: /fieldnotes/:name/
 
 # Defaults
 defaults:
@@ -64,6 +73,11 @@ defaults:
       type: "case_studies"
     values:
       layout: "case-study"
+  - scope:
+      path: ""
+      type: "field_notes"
+    values:
+      layout: "article"
 
 # Exclude from build
 exclude:

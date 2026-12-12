@@ -5,6 +5,10 @@ layout: default
   {% assign category = 'Announcements' %}
   {% assign archive_url = '/press.html' %}
   {% assign share_type = 'release' %}
+{% elsif page.collection == 'field_notes' %}
+  {% assign category = 'Field Notes' %}
+  {% assign archive_url = '/fieldnotes/' %}
+  {% assign share_type = 'issue' %}
 {% elsif page.collection == 'case_studies' %}
   {% assign category = 'Case studies' %}
   {% assign archive_url = '/case-studies.html' %}
@@ -15,6 +19,7 @@ layout: default
   {% assign share_type = 'story' %}
 {% endif %}
 {% assign intro = page.subtitle | default: page.description %}
+{% if page.collection == 'field_notes' %}{% assign intro = nil %}{% endif %}
 {% assign word_count = content | strip_html | number_of_words %}
 {% assign reading_minutes = word_count | plus: 219 | divided_by: 220 %}
 <article>
@@ -35,6 +40,7 @@ layout: default
       {% endif %}
       <div class="article__body">{{ content }}</div>
       {% if page.pdf and page.collection == 'case_studies' %}<p class="article-resource"><a href="{{ page.pdf | relative_url }}" download>Download full case study (PDF) ↗</a></p>{% endif %}
+      {% if page.collection == 'field_notes' %}{% include fieldnotes-signup.html compact=true %}{% endif %}
       <div class="article-end"><span class="end-mark" aria-hidden="true">●</span>{% include social-share.html title=page.title url=page.url type=share_type %}</div>
     </div>
   </div>
@@ -43,6 +49,8 @@ layout: default
   {% assign related_items = site.posts %}
 {% elsif page.collection == 'press_releases' %}
   {% assign related_items = site.press_releases | sort: 'date' | reverse %}
+{% elsif page.collection == 'field_notes' %}
+  {% assign related_items = site.field_notes | sort: 'date' | reverse %}
 {% else %}
   {% assign related_items = site.case_studies | sort: 'date' | reverse %}
 {% endif %}
