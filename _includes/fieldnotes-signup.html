@@ -7,7 +7,7 @@
     <p>Company updates and progress reports, sent when there's something worth sharing.</p>
   </div>
   {% if fn.provider == 'brevo' and fn.brevo_form_action != '' %}
-  <form class="fieldnotes-signup__form" action="{{ fn.brevo_form_action }}" method="post">
+  <form class="fieldnotes-signup__form" action="{{ fn.brevo_form_action }}" method="post" data-brevo-form data-success="{{ '/fieldnotes/check-your-inbox/' | relative_url }}">
     <label for="fieldnotes-email-{{ fn_id }}">Email address</label>
     <div class="fieldnotes-signup__row">
       <input type="email" name="EMAIL" id="fieldnotes-email-{{ fn_id }}" required autocomplete="email" placeholder="you@example.com">
@@ -15,8 +15,31 @@
     </div>
     <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="fieldnotes-signup__trap">
     <input type="hidden" name="locale" value="en">
-    <small>We'll send a confirmation email first. Unsubscribe anytime.</small>
+    <input type="hidden" name="html_type" value="simple">
+    <small data-status>We'll send a confirmation email first. Unsubscribe anytime.</small>
   </form>
+  <script>
+  (function () {
+    var form = document.currentScript.previousElementSibling;
+    if (!form || !window.fetch || !window.FormData) return;
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      var button = form.querySelector('button');
+      var status = form.querySelector('[data-status]');
+      button.disabled = true;
+      fetch(form.action, { method: 'POST', body: new FormData(form) })
+        .then(function (response) { return response.json(); })
+        .then(function (result) {
+          if (result && result.success) { window.location.href = form.getAttribute('data-success'); return; }
+          throw new Error('not saved');
+        })
+        .catch(function () {
+          button.disabled = false;
+          status.textContent = "Your subscription couldn't be saved. Please check the address and try again.";
+        });
+    });
+  })();
+  </script>
   {% else %}
   <form class="fieldnotes-signup__form" action="https://buttondown.com/api/emails/embed-subscribe/{{ fn.buttondown_user }}" method="post">
     <label for="fieldnotes-email-{{ fn_id }}">Email address</label>

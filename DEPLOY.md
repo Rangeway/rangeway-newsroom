@@ -10,8 +10,10 @@ adds the new host and certificate once DNS points at the VPS, and
 rebrand is merged.
 
 Field Notes: the archive lives at /fieldnotes/. The signup form posts to the
-provider in `newsletter` in `_config.yml` (Brevo from January 1; it falls back to
-Buttondown while `brevo_form_action` is empty). Once Buttondown is cancelled and
+provider in `newsletter` in `_config.yml`. From January 1 that is Brevo's
+"Field Notes signup (Newsroom)" form (double opt-in to the Field Notes list); a
+small script posts it and sends people to /fieldnotes/check-your-inbox/, and the
+confirmation link lands on /fieldnotes/subscribed/. Once Buttondown is cancelled and
 the fieldnotes.rangeway.co DNS record points at the VPS,
 `ops/fieldnotes-redirect-rangeway.sh` sends the old Buttondown addresses to the
 matching archive pages.
