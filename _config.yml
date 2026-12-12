@@ -17,7 +17,7 @@ organization:
   phone: "(650) 420-6300"
 
 # Field Notes newsletter signup (provider: buttondown or brevo)
-field_notes:
+newsletter:
   provider: buttondown
   buttondown_user: rangeway
   brevo_form_action: ""
