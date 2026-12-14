@@ -1,3 +1,6 @@
+# Read built pages as UTF-8 regardless of the machine locale.
+Encoding.default_external = Encoding::UTF_8
+
 require 'tmpdir'
 require 'fileutils'
 require 'open3'
