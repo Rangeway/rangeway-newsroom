@@ -33,6 +33,10 @@ Current Mile is a hospitality-first premium EV charging network. Designed by hos
 
 Current Mile is the trade name of Rangeway Energy, Inc.
 
+### About Nerava
+
+Nerava makes software that connects electric vehicles with the businesses around them. Built for merchants, properties, charging networks and loyalty programs, its platform is designed to confirm a charging session, apply each partner's rules and keep a record of the outcome, all behind the partner's own brand. Learn more at [nerava.network](https://nerava.network/).
+
 ### Media Contact
 
 **Current Mile**<br>Media Relations<br>[media@currentmile.com](mailto:media@currentmile.com)
