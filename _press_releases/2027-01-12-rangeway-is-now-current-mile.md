@@ -21,7 +21,7 @@ With the new name, Current Mile is also introducing names for its three location
 - **Pavilion:** an automated, unstaffed location with ultra-fast charging and a climate-controlled driver's lounge.
 - **Reserve:** a staffed destination with ultra-fast charging, a full driver's lounge and food and drink.
 
-Charging remains app-free, and Pathfinder Rewards, the company's loyalty program, keeps its name. The brand's colors, typography and design direction carry forward unchanged, alongside a new wordmark in which the C of Current holds the amber dot that marked the original logo. A new tagline describes what the company wants every stop to feel like: "Rest well. Leave charged."
+Charging remains app-free. The brand's colors, typography and design direction carry forward unchanged, alongside a new wordmark in which the C of Current holds the amber dot that marked the original logo. A new tagline describes what the company wants every stop to feel like: "Rest well. Leave charged."
 
 Current Mile's website is now [currentmile.com](https://currentmile.com). The story behind the name is on the [Current Mile blog](/blog/2027/01/01/the-name-we-grew-into.html).
 

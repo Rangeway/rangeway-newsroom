@@ -17,9 +17,7 @@ The idea grew past the coastline. The more time we spent at charging stops, the 
 
 Our first logo said the same thing. It was a mountain range under an amber sky, and people read it exactly as drawn. When we [introduced the Path Mark in December 2025](/blog/2025/12/17/road-ahead.html), we wrote about the question we kept hearing from partners and investors: "Oh, so you're building at national parks?" The new mark helped. The name still carried the same picture.
 
-We started thinking like hotel operators, not utility companies. Everything we've built since has followed from that.
-
-That shift came from experience. I spent more than 15 years in luxury hospitality operations before starting this company. The instincts that make a hotel feel right are the same ones a charging stop needs: a clean restroom, a comfortable chair, warm light after dark and a place that has thought about what you need before you ask.
+The shift to hospitality came from experience. I spent more than 15 years in luxury hospitality operations before starting this company. The instincts that make a hotel feel right are the same ones a charging stop needs: a clean restroom, a comfortable chair, warm light after dark and a place that has thought about what you need before you ask.
 
 ## Outgrowing the Name
 
@@ -87,7 +85,7 @@ Neither half works without the other. A beautiful lounge doesn't help if the cha
 
 The name and the mark are new. The team, the plan and the standard we hold ourselves to are the same.
 
-If you've followed us as Rangeway, very little about how we work will change. We still think like hotel operators, not utility companies. Every location still starts with the guest experience, and the projects already underway continue under the new name.
+If you've followed us as Rangeway, very little about how we work will change. Every location still starts with the guest experience, and the projects already underway continue under the new name.
 
 Charging stays app-free. You'll find us at [currentmile.com](https://currentmile.com), and our email addresses now end in @currentmile.com.
 
