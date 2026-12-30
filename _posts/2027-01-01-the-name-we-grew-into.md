@@ -89,6 +89,6 @@ The name and the mark are new. The team, the plan and the standard we hold ourse
 
 If you've followed us as Rangeway, very little about how we work will change. We still think like hotel operators, not utility companies. Every location still starts with the guest experience, and the projects already underway continue under the new name.
 
-Charging stays app-free. Pathfinder Rewards keeps its name. You'll find us at [currentmile.com](https://currentmile.com), and our email addresses now end in @currentmile.com.
+Charging stays app-free. You'll find us at [currentmile.com](https://currentmile.com), and our email addresses now end in @currentmile.com.
 
 Thank you to everyone who has followed Rangeway this far. We're glad to have you with us for the miles ahead.
