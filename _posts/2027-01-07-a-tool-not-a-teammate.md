@@ -11,7 +11,7 @@ image: /assets/images/blog2027-01-07.png
 
 Current Mile is a small company with a long list. We're building charging locations that feel more like a good hotel lobby than a parking lot, and that takes site research, utility applications, host conversations, financing work, design, writing and a fair amount of code. We use AI for a lot of that work, and we want to be clear about how.
 
-AI is a tool here. It is not an employee, a teammate or a member of staff. It doesn't have a title, a headshot or a seat in our meetings. A person decides what we do, signs what we sign and answers for the result.
+AI is a tool here. It is not an employee, a teammate or a member of staff. It doesn't have a job title, an avatar or a seat in our meetings. A person decides what we do, signs what we sign and answers for the result.
 
 That sounds like a small distinction. We think it matters, especially for a company that wants to be known for hospitality.
 
@@ -50,6 +50,12 @@ It also doesn't pretend to be a person. That one deserves its own section.
 ## Where You Might Meet It
 
 There is one place you can talk to our AI directly: our office phone line. When you call, Phoebe, our AI receptionist, picks up. She answers questions about Current Mile from what we've published, and she tells you up front that she's an AI assistant. When a call needs a person, she gets it to one.
+
+## Where You Won't
+
+Alternating Current, our podcast, is hosted by a person. Zak Winnick, our founder, sits down with partners and other people doing interesting work in EV charging, and every conversation on the show is between two people. AI doesn't host it, and it doesn't voice it.
+
+There's no shortage of AI-generated podcasts. Ours isn't going to be one of them.
 
 ## Why We Draw the Line Here
 
