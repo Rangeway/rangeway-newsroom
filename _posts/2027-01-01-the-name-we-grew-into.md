@@ -1,6 +1,6 @@
 ---
 layout: post
-date: 2027-01-01 06:45:00 -0800
+date: 2027-01-01 06:15:00 -0800
 title: "The Name We Grew Into"
 subtitle: "Rangeway is now Current Mile. Here's why we changed our name and what it means for the network we're building."
 author: Zak Winnick
