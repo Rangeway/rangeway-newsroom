@@ -2,7 +2,7 @@
 layout: press-release
 title: "Rangeway Is Now Current Mile"
 subtitle: "The hospitality-first EV charging network takes a new name and introduces three location formats: Grove, Pavilion and Reserve."
-date: 2027-01-04 06:15:00 -0800
+date: 2027-01-01 06:15:00 -0800
 description: "Rangeway is now Current Mile, a hospitality-first premium EV charging network, and introduces three location formats: Grove, Pavilion and Reserve."
 image: /assets/images/current-mile-announcement-social.png
 ---
