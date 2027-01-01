@@ -3,19 +3,30 @@ layout: default
 title: Newsroom
 ---
 {% assign published_posts = site.posts | where_exp: 'post', 'post.date <= site.time' %}
-{% assign lead = published_posts | first %}
 {% assign published_releases = site.press_releases | where_exp: 'release', 'release.date <= site.time' | sort: 'date' | reverse %}
 {% assign published_studies = site.case_studies | where_exp: 'study', 'study.date <= site.time' | sort: 'date' | reverse %}
+{% comment %}The newest story or announcement leads. An announcement wins when both carry the same date.{% endcomment %}
+{% assign lead = published_posts | first %}
+{% assign lead_category = 'Stories' %}
+{% assign post_offset = 1 %}
+{% assign release_offset = 0 %}
+{% assign newest_release = published_releases | first %}
+{% if newest_release and newest_release.date >= lead.date %}
+  {% assign lead = newest_release %}
+  {% assign lead_category = 'Announcements' %}
+  {% assign post_offset = 0 %}
+  {% assign release_offset = 1 %}
+{% endif %}
 <div class="masthead wrap"><h1>Newsroom<span class="amber-dot">.</span></h1><p>News, announcements &amp; insights <br>from Current Mile.</p></div>
 {% if lead %}
 <section class="lead wrap" aria-labelledby="lead-title">
-  {% if lead.image %}<a class="lead-image" href="{{ lead.url | relative_url }}"><img src="{{ lead.image | relative_url }}" alt="{{ lead.title | escape }}" fetchpriority="high"></a>{% endif %}
+  {% if lead.image %}<a class="lead-image{% if lead.lead_image %} lead-image--own{% endif %}" href="{{ lead.url | relative_url }}"><img src="{{ lead.lead_image | default: lead.image | relative_url }}" alt="{{ lead.title | escape }}" fetchpriority="high"></a>{% endif %}
   <div class="lead-copy">
-    {% include editorial-meta.html item=lead category='Stories' %}
+    {% include editorial-meta.html item=lead category=lead_category %}
     {% assign lead_title_parts = lead.title | split: ',' %}
     <h2 id="lead-title"><a href="{{ lead.url | relative_url }}">{% if lead_title_parts.size > 1 %}{{ lead_title_parts.first | escape }},<br><span>{{ lead.title | remove_first: lead_title_parts.first | remove_first: ',' | strip | escape }}</span>{% else %}{{ lead.title | escape }}{% endif %}</a></h2>
     <p>{{ lead.subtitle | default: lead.description | default: lead.excerpt | strip_html | truncatewords: 40 }}</p>
-    <a class="lead-link" href="{{ lead.url | relative_url }}">Read the story <span aria-hidden="true">↗</span></a>
+    <a class="lead-link" href="{{ lead.url | relative_url }}">Read the {% if lead_category == 'Announcements' %}announcement{% else %}story{% endif %} <span aria-hidden="true">↗</span></a>
   </div>
 </section>
 {% endif %}
@@ -28,8 +39,8 @@ title: Newsroom
   </div></div>
   <div class="story-grid">
     {% assign latest_items = '' | split: '' %}
-    {% for post in published_posts offset:1 limit:3 %}{% assign latest_items = latest_items | push: post %}{% endfor %}
-    {% for release in published_releases limit:1 %}{% assign latest_items = latest_items | push: release %}{% endfor %}
+    {% for post in published_posts offset:post_offset limit:3 %}{% assign latest_items = latest_items | push: post %}{% endfor %}
+    {% for release in published_releases offset:release_offset limit:1 %}{% assign latest_items = latest_items | push: release %}{% endfor %}
     {% for study in published_studies limit:1 %}{% assign latest_items = latest_items | push: study %}{% endfor %}
     {% assign latest_items = latest_items | sort: 'date' | reverse %}
     {% for item in latest_items %}{% case item.collection %}{% when 'press_releases' %}{% assign item_category = 'Announcements' %}{% when 'case_studies' %}{% assign item_category = 'Case studies' %}{% else %}{% assign item_category = 'Stories' %}{% endcase %}{% include editorial-card.html item=item category=item_category %}{% endfor %}
