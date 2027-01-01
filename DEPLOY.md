@@ -1,7 +1,22 @@
-# Deploy & Ops — Rangeway Newsroom
+# Deploy & Ops: Current Mile Newsroom
 
-The Newsroom is served by Nginx at https://newsroom.rangeway.co from
-/var/www/rangeway-newsroom on the Rangeway VPS (72.60.71.39).
+The Newsroom is served by Nginx at https://newsroom.currentmile.com from
+/var/www/rangeway-newsroom on the Rangeway VPS (72.60.71.39). The old
+host, newsroom.rangeway.co, permanently redirects every path to the new one.
+
+Domain change (January 2027): `ops/newsroom-domain-step1-add-currentmile.sh`
+adds the new host and certificate once DNS points at the VPS, and
+`ops/newsroom-domain-step2-redirect-rangeway.sh` turns on the redirect after the
+rebrand is merged.
+
+Field Notes: the archive lives at /fieldnotes/. The signup form posts to the
+provider in `newsletter` in `_config.yml`. From January 1 that is Brevo's
+"Field Notes signup (Newsroom)" form (double opt-in to the Field Notes list); a
+small script posts it and sends people to /fieldnotes/check-your-inbox/, and the
+confirmation link lands on /fieldnotes/subscribed/. Once Buttondown is cancelled and
+the fieldnotes.rangeway.co DNS record points at the VPS,
+`ops/fieldnotes-redirect-rangeway.sh` sends the old Buttondown addresses to the
+matching archive pages.
 
 ## Publishing
 

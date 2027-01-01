@@ -1,8 +1,8 @@
-revision: "November 2026"
+revision: "January 2027"
 overview: >-
-  Rangeway is building a hospitality-first EV charging network. Built on the conviction that EV charging is a hospitality problem, not a utility one, Rangeway treats every stop as an experience worth designing. The stop itself should be worth the time.
+  Current Mile is building a hospitality-first EV charging network. Built on the conviction that EV charging is a hospitality problem, not a utility one, Current Mile treats every stop as an experience worth designing. The stop itself should be worth the time.
 boilerplate: >-
-  Rangeway is building a hospitality-first EV charging network, shaped by the conviction that the stop itself should be worth the time. Its three destination formats, Waystation, Basecamp, and Summit, bring charging together with indoor comfort, full-service hospitality, and overnight stays at different scales. ChargeVia by Rangeway extends the approach through a gas station-style fast-charging concept that can stand on its own or adapt to existing retail and roadside destinations. Founded by Zak Winnick, whose background includes 15+ years in luxury hospitality operations, Rangeway is based in San Francisco, California. Learn more at rangeway.co.
+  Current Mile is building a hospitality-first EV charging network, shaped by the conviction that the stop itself should be worth the time. Its three location formats bring charging together with hospitality at different scales: Grove, fast charging hosted at partner businesses; Pavilion, an automated stop with a climate-controlled driver's lounge; and Reserve, a staffed destination with a full driver's lounge and food and drink. Founded by Zak Winnick, whose background includes 15+ years in luxury hospitality operations, Current Mile is based in San Francisco, California. Learn more at currentmile.com.
 facts:
   - label: Founded
     value: "2025"
@@ -10,60 +10,61 @@ facts:
     value: San Francisco, California
   - label: Founder and CEO
     value: Zak Winnick
+  - label: Formerly
+    value: Rangeway
   - label: Website
-    value: rangeway.co
+    value: currentmile.com
 formats:
-  - name: Waystation
+  - name: Grove
+    line: The stop that always works
+    description: Fast charging hosted at partner businesses such as markets, cafes and retail centers, making charging part of a stop for coffee, a meal or a break.
+  - name: Pavilion
     line: Streamlined comfort
     description: An automated, unstaffed stop pairing ultra-fast charging with a climate-controlled driver's lounge, premium restrooms, seating, Wi-Fi, and automated retail.
-  - name: Basecamp
+  - name: Reserve
     line: The full-service destination
     description: A staffed, full-service destination with a larger driver's lounge, a hospitality-trained on-site team, and food-and-beverage or retail space for a local operator.
-  - name: Summit
-    line: Where the road meets rest
-    description: A hospitality destination designed for overnight stays, with Lookouts, a central clubhouse, and off-grid charging.
-chargevia: ChargeVia by Rangeway is the primary product expression. It can stand on its own, and it remains a Rangeway product and host-site format.
 founder_bio: >-
-  Zak Winnick is the founder and CEO of Rangeway. He brings 15+ years in luxury hospitality operations and firsthand experience as an EV driver to the company. His work starts with a simple conviction: charging should feel like hospitality.
+  Zak Winnick is the founder and CEO of Current Mile. He brings 15+ years in luxury hospitality operations and firsthand experience as an EV driver to the company. His work starts with a simple conviction: charging should feel like hospitality.
 logos:
   - name: Charcoal & amber
-    file: rangeway-charcoal-amber.svg
+    file: current-mile-charcoal-amber.svg
     surface: light
   - name: Cream & amber
-    file: rangeway-cream-amber.svg
+    file: current-mile-cream-amber.svg
     surface: dark
   - name: Sage avatar
-    file: rangeway-avatar.svg
+    file: current-mile-avatar.svg
     surface: light
   - name: Charcoal monochrome
-    file: rangeway-charcoal-mono.svg
+    file: current-mile-charcoal-mono.svg
     surface: light
   - name: Cream monochrome
-    file: rangeway-cream-mono.svg
+    file: current-mile-cream-mono.svg
     surface: dark
   - name: Charcoal mark
-    file: rangeway-icon-charcoal.svg
+    file: current-mile-icon-charcoal.svg
     surface: light
   - name: Cream mark
-    file: rangeway-icon-cream.svg
+    file: current-mile-icon-cream.svg
     surface: dark
 images:
-  - name: Basecamp
-    file: basecamp-concept.jpg
-    alt: Basecamp concept with a warm timber lounge and covered charging spaces.
-    width: 2496
-    height: 1696
-  - name: Driver's lounge
-    file: drivers-lounge-concept.jpg
-    alt: Concept of a driver's lounge with warm lighting and comfortable seating.
-    width: 1024
-    height: 1024
-  - name: ChargeVia by Rangeway
-    file: chargevia-concept.jpg
-    alt: ChargeVia fast-charging concept illuminated at night beneath a timber canopy.
-    width: 2000
-    height: 1116
+  - name: Grove
+    file: grove-concept.jpg
+    alt: Grove concept with two charging dispensers in front of a neighborhood market under oak trees.
+    width: 1672
+    height: 941
+  - name: Pavilion
+    file: pavilion-concept.jpg
+    alt: Pavilion concept in daylight with a glass-fronted driver's lounge beside a charging canopy.
+    width: 1671
+    height: 941
+  - name: Reserve
+    file: reserve-concept.jpg
+    alt: Reserve concept with guests on a cafe patio beside a timber charging canopy at golden hour.
+    width: 1800
+    height: 1195
 usage: >-
-  Sage #505B4D is the primary brand field. Cream #F5EBDD is the main light canvas. Charcoal #282A29 carries text. Amber #F4A855 is the path mark and selected accents. On cream, use the charcoal wordmark with the amber path mark. On sage or charcoal, use the cream wordmark with the amber path mark. The primary avatar and app icon is the sage-field R. Keep the wordmark at least 140px wide and the standalone R at least 24px. The 16px favicon is the compact exception. Do not stretch, rotate, add shadows, redraw the lettering, recolor the dot independently, crop the R, or place the standalone R next to the wordmark.
+  Sage #505B4D is the primary brand field. Cream #F5EBDD is the main light canvas. Charcoal #282A29 carries text. Amber #F4A855 is the path dot and selected accents. On cream, use the charcoal wordmark with the amber dot. On sage or charcoal, use the cream wordmark with the amber dot. The primary avatar and app icon is the sage-field C. Keep the wordmark at least 140px wide and the standalone C at least 24px. The 16px favicon is the compact exception. Do not stretch, rotate, add shadows, redraw the lettering, recolor the dot independently, crop the C, or place the standalone C next to the wordmark.
 credits: >-
-  Images: Rangeway. Identify all destination images as concept renderings when reproduced. They illustrate the intended experience, not operating properties. For additional assets or usage questions, contact media@rangeway.co.
+  Images: Current Mile. Identify all location images as concept renderings when reproduced. They illustrate the intended experience, not operating properties. For additional assets or usage questions, contact media@currentmile.com.

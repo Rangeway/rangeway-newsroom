@@ -1,5 +1,5 @@
 {% assign page_summary = page.description | default: page.subtitle | default: site.description %}
-{% assign social_image = page.og_image | default: page.image | default: '/assets/images/brand/rangeway-social.png' %}
+{% assign social_image = page.og_image | default: page.image | default: '/assets/images/brand/current-mile-social.png' %}
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,7 +8,7 @@
   <meta name="author" content="{{ page.author | default: site.organization.name | escape }}">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/brand/rangeway-avatar.svg' | relative_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/brand/current-mile-avatar.svg' | relative_url }}">
   <meta name="theme-color" content="#282A29">
   <meta property="og:type" content="{% if page.layout == 'post' or page.layout == 'press-release' or page.layout == 'case-study' %}article{% else %}website{% endif %}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
@@ -17,7 +17,7 @@
   <meta property="og:image" content="{{ social_image | absolute_url }}">
   <meta property="og:site_name" content="{{ site.organization.name | escape }}">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@rangewayenergy">
+  <meta name="twitter:site" content="@CurrentMileEV">
   <meta name="twitter:title" content="{{ page.title | default: site.title | escape }}">
   <meta name="twitter:description" content="{{ page_summary | strip_html | escape }}">
   <meta name="twitter:image" content="{{ social_image | absolute_url }}">
@@ -35,8 +35,8 @@
 <body>
 <a class="skip" href="#main-content">Skip to content</a>
 <header class="nav">
-  <a class="brand" href="{{ '/' | relative_url }}" aria-label="Rangeway Newsroom home">
-    <img src="{{ '/assets/images/brand/rangeway-cream-amber.svg' | relative_url }}" width="332" height="72" alt="Rangeway">
+  <a class="brand" href="{{ '/' | relative_url }}" aria-label="Current Mile Newsroom home">
+    <img src="{{ '/assets/images/brand/current-mile-cream-amber.svg' | relative_url }}" width="507" height="72" alt="Current Mile">
     <span>Newsroom</span>
   </a>
   <nav class="desktop-links" aria-label="Primary">
@@ -45,7 +45,7 @@
     <a href="{{ '/case-studies.html' | relative_url }}" {% if page.url contains '/case-studies' %}aria-current="page"{% endif %}>Case studies</a>
     {% if site.newsletter.archive %}<a href="{{ '/fieldnotes/' | relative_url }}" {% if page.url contains '/fieldnotes' %}aria-current="page"{% endif %}>Field Notes</a>{% endif %}
     <a href="{{ '/media-kit.html' | relative_url }}" {% if page.url contains '/media-kit' %}aria-current="page"{% endif %}>Media resources</a>
-    <a class="main-site" href="{{ site.organization.main_site }}">Rangeway.co <span aria-hidden="true">↗</span></a>
+    <a class="main-site" href="{{ site.organization.main_site }}">CurrentMile.com <span aria-hidden="true">↗</span></a>
   </nav>
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu <span aria-hidden="true">＋</span></button>
   <nav id="mobile-menu" hidden aria-label="Mobile navigation">
@@ -54,6 +54,6 @@
     <a href="{{ '/case-studies.html' | relative_url }}">Case studies</a>
     {% if site.newsletter.archive %}<a href="{{ '/fieldnotes/' | relative_url }}">Field Notes</a>{% endif %}
     <a href="{{ '/media-kit.html' | relative_url }}">Media resources</a>
-    <a href="{{ site.organization.main_site }}">Rangeway.co ↗</a>
+    <a href="{{ site.organization.main_site }}">CurrentMile.com ↗</a>
   </nav>
 </header>

@@ -1,34 +1,34 @@
-# Rangeway Energy Newsroom
+# Current Mile Newsroom
 # Jekyll configuration for GitHub Pages
 
 # Site settings
-title: Rangeway Newsroom
-description: "Stories, announcements, and media resources from Rangeway, a hospitality-first EV charging network in development."
-url: "https://newsroom.rangeway.co"
+title: Current Mile Newsroom
+description: "Stories, announcements, and media resources from Current Mile, a hospitality-first EV charging network in development."
+url: "https://newsroom.currentmile.com"
 baseurl: ""
-asset_version: "2026-12-11-field-notes"
+asset_version: "2027-01-01-current-mile"
 
 # Organization info
 organization:
-  name: Rangeway
-  tagline: "Travel farther. Stop better."
-  main_site: "https://rangeway.co"
-  email: media@rangeway.co
+  name: Current Mile
+  tagline: "Rest well. Leave charged."
+  main_site: "https://currentmile.com"
+  email: media@currentmile.com
   phone: "(650) 420-6300"
 
 # Field Notes newsletter signup (provider: buttondown or brevo)
 newsletter:
-  archive: false  # Field Notes section stays hidden until the January 1 rebrand
-  provider: buttondown
+  archive: true
+  provider: brevo
   buttondown_user: rangeway
-  brevo_form_action: ""
+  brevo_form_action: "https://fec51b97.sibforms.com/serve/MUIFAHY2SNJDSFzffqpsGmQE5qXFdLnU86kZv-5WivLPaSbI7mr2knog1d5EE2iuKsP65Lj9ycZYUdTauytAxJ3gGH86R8zyH5AOK4wy9nBXM_b3UtTx9OJEGaEpTrUdWUqJu2ymA6aESGsahIuxbz0VpqAq0nGJPYzgPYdgFK8cmxohDs0TtGpZ_-wM-SDa53JCbk0IGP8gKfUCNQ=="
 
 # Social media
 social:
-  twitter: "https://x.com/rangewayev"
-  instagram: "https://instagram.com/rangewayev"
-  linkedin: "https://linkedin.com/company/rangewayenergy"
-  youtube: "https://youtube.com/@rangewayev"
+  twitter: "https://x.com/CurrentMileEV"
+  instagram: "https://instagram.com/CurrentMileEV"
+  linkedin: "https://www.linkedin.com/company/currentmile"
+  youtube: "https://youtube.com/@CurrentMileEV"
 
 # Analytics
 analytics:
@@ -53,7 +53,7 @@ collections:
     output: true
     permalink: /case-studies/:title/
   field_notes:
-    output: false
+    output: true
     permalink: /fieldnotes/:name/
 
 # Defaults
@@ -82,7 +82,6 @@ defaults:
 
 # Exclude from build
 exclude:
-  - fieldnotes/index.html
   - Gemfile
   - Gemfile.lock
   - Gemfile.lock
