@@ -2,11 +2,11 @@
 layout: press-release
 title: "Rangeway Forms St. Louis Joint Venture with LoüTeq, Names Luke Schuette Director of Design and Construction"
 date: 2026-06-05 06:15:00 -0700
-description: "Rangeway forms Rangeway St. Louis joint venture with sustainable structure manufacturer LoüTeq and names founder and CEO Luke Schuette Director of Design and Construction."
+description: "Rangeway forms Rangeway St. Louis joint venture with sustainable structure manufacturer LoüTeq and names founder and CEO Luke Schuette Director of Design."
 image: /assets/images/rangeway-louteq-stlouis-social.jpg
 ---
 
-**ST. LOUIS, MO**: Rangeway, America's first hospitality-driven premium EV charging network, is excited to announce the formation of Rangeway St. Louis, a joint venture with sustainable structure manufacturer LoüTeq to develop premium EV charging locations across the St. Louis market. As part of the partnership, LoüTeq founder and CEO Luke Schuette joins the Rangeway leadership team as Director of Design and Construction.
+**ST. LOUIS, MO**: Rangeway, America's first hospitality-driven premium EV charging network, is excited to announce the formation of Rangeway St. Louis, a joint venture with sustainable structure manufacturer LoüTeq to develop premium EV charging locations across the St. Louis market. As part of the partnership, LoüTeq founder and CEO Luke Schuette joins the Rangeway leadership team as Director of Design.
 
 Rangeway St. Louis will operate as a majority-owned Rangeway entity, with Schuette holding the joint venture partnership position. The venture combines Rangeway's hospitality-driven network model with LoüTeq's sustainable building expertise to deliver Rangeway's premium driver experience across the region.
 
@@ -20,9 +20,9 @@ Delivering that elevated experience requires partners who think about charging t
 
 "After years of designing EV infrastructure for other operators, joining Rangeway is the first opportunity I've had to bring real architectural ambition to this category," said Schuette. "Zak is building a hospitality network that happens to charge cars. That's the conversation I've been wanting to have for over a decade."
 
-### Director of Design and Construction
+### Director of Design
 
-In his role on the Rangeway leadership team, Schuette will oversee architectural design and construction execution across Rangeway's growing network of Trailheads, Waystations, Basecamps, and Summit destinations. LoüTeq remains Rangeway's preferred structural and building partner across all four network formats, with materials and fabrication produced at the company's St. Louis facility.
+In his role on the Rangeway leadership team, Schuette will oversee architectural design execution across Rangeway's growing network of Trailheads, Waystations, Basecamps, and Summit destinations. LoüTeq remains Rangeway's preferred structural and building partner across all four network formats, with materials and fabrication produced at the company's St. Louis facility.
 
 ![Luke Schuette standing beside an engineered bamboo solar charging canopy he designed for BMW.](/assets/images/rangeway-louteq-luke-bmw.png)
 *Luke Schuette with an engineered bamboo solar charging canopy he designed for BMW, prior to joining Rangeway.*
