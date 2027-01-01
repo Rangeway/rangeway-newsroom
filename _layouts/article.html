@@ -30,7 +30,7 @@ layout: default
     <div class="article-intro">{% if intro %}<p>{{ intro | strip_html }}</p>{% endif %}<span>{% if page.author %}By {{ page.author | escape }}<br>{% endif %}{{ reading_minutes }} min read</span></div>
   </header>
   {% if page.image %}
-  <figure class="article-cover wrap"><img src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}"></figure>
+  <figure class="article-cover{% if page.cover_full %} article-cover--full{% endif %} wrap"><img src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}"></figure>
   {% endif %}
   <div class="reading-layout wrap">
     <aside class="contents" data-article-toc aria-label="In this article"><span class="eyebrow">In this article</span></aside>
