@@ -36,10 +36,12 @@ end
 
 home = page(root, '/index.html')
 lead = home.at_css('.lead h2 a')
-blog_archive = page(root, '/blog.html')
-latest_archive_title = blog_archive.at_css('.story-tile h3')&.text&.strip
+newest_story = published['posts'].first
+newest_release = published['press_releases'].first
+# An announcement leads when it carries the same date as the newest story.
+expected_lead = newest_release && newest_release.date >= newest_story.date ? newest_release : newest_story
 normalize_title = ->(text) { text.to_s.gsub(/\s+/, ' ').gsub(/,\s*/, ', ').strip }
-check(lead && normalize_title.call(lead.text) == normalize_title.call(latest_archive_title), 'Latest published story is not the lead')
+check(lead && normalize_title.call(lead.text) == normalize_title.call(expected_lead.data['title']), 'Newest story or announcement is not the lead')
 cards = home.css('.latest .story-grid .story-tile')
 check(cards.length == 5, "Expected five latest cards, got #{cards.length}")
 check(cards.map { |card| card['data-category'] }.tally == { 'Stories' => 3, 'Announcements' => 1, 'Case studies' => 1 }, 'Latest category mix changed')

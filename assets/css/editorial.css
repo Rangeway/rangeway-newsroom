@@ -108,3 +108,5 @@ footer{background:var(--ink);color:var(--cream);padding:64px var(--gutter) 28px}
 @media(max-width:760px){.fieldnotes-signup{grid-template-columns:1fr;padding:30px 24px;gap:24px}.fieldnotes-signup__row{flex-direction:column}}
 
 .article-cover--full img{aspect-ratio:16/9}
+.lead-image--own{aspect-ratio:1.45}.lead-image--own img{position:absolute;inset:0;object-position:60% 75%}
+@media(min-width:761px) and (max-width:1080px){.lead-image--own{aspect-ratio:auto}}
