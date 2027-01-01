@@ -5,6 +5,7 @@ subtitle: "The hospitality-first EV charging network takes a new name and introd
 date: 2027-01-01 00:00:00 -0800
 description: "Rangeway is now Current Mile, a hospitality-first premium EV charging network, and introduces three location formats: Grove, Pavilion and Reserve."
 image: /assets/images/current-mile-announcement-social.png
+og_image: /assets/images/current-mile-announcement-share.jpg
 ---
 
 **SAN FRANCISCO, CA**: Rangeway, the hospitality-first premium EV charging network, today announced that it is now Current Mile. The new name reflects what the company has become: a hospitality company that treats every charging stop as a guest experience rather than a utility transaction.
