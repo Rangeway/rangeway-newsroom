@@ -110,7 +110,7 @@ Numbered lists:
 
 ---
 
-*Want to stay updated? Subscribe to our [Field Notes newsletter](https://newsroom.currentmile.com/fieldnotes/).*
+*Want to stay updated? Subscribe to our [Field Notes newsletter](https://newsletter.currentmile.com/).*
 ```
 
 **Example filename:** `2024-11-15-construction-update-baker.md`
