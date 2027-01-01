@@ -6,7 +6,8 @@ subtitle: "Rangeway is now Current Mile. Here's why we changed our name and what
 author: Zak Winnick
 category: blog
 description: "Rangeway is now Current Mile. Why we changed our name, what Current Mile means, and how we chose the new mark and the line that comes with it."
-image: /assets/images/blog2027-01-01.png
+image: /assets/images/blog2027-01-01-cover.jpg
+cover_full: true
 og_image: /assets/images/blog2027-01-01-share.jpg
 ---
 

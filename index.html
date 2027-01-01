@@ -27,9 +27,12 @@ title: Newsroom
     <button type="button" data-filter="Case studies" aria-pressed="false">Case studies</button>
   </div></div>
   <div class="story-grid">
-    {% for post in published_posts offset:1 limit:3 %}{% include editorial-card.html item=post category='Stories' %}{% endfor %}
-    {% assign latest_release = published_releases | first %}{% if latest_release %}{% include editorial-card.html item=latest_release category='Announcements' %}{% endif %}
-    {% assign latest_study = published_studies | first %}{% if latest_study %}{% include editorial-card.html item=latest_study category='Case studies' %}{% endif %}
+    {% assign latest_items = '' | split: '' %}
+    {% for post in published_posts offset:1 limit:3 %}{% assign latest_items = latest_items | push: post %}{% endfor %}
+    {% for release in published_releases limit:1 %}{% assign latest_items = latest_items | push: release %}{% endfor %}
+    {% for study in published_studies limit:1 %}{% assign latest_items = latest_items | push: study %}{% endfor %}
+    {% assign latest_items = latest_items | sort: 'date' | reverse %}
+    {% for item in latest_items %}{% case item.collection %}{% when 'press_releases' %}{% assign item_category = 'Announcements' %}{% when 'case_studies' %}{% assign item_category = 'Case studies' %}{% else %}{% assign item_category = 'Stories' %}{% endcase %}{% include editorial-card.html item=item category=item_category %}{% endfor %}
   </div>
 </section>
 <section class="podcast wrap" aria-labelledby="podcast-title">
