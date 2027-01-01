@@ -2,7 +2,7 @@
 layout: press-release
 title: "Current Mile Introduces Pathfinder Rewards, a Free Loyalty Program for EV Drivers"
 subtitle: "Developed with Nerava, the program works like an airline or hotel program, with points to spend, status to earn and no membership needed to charge."
-date: 2027-02-09 06:15:00 -0800
+date: 2027-03-09 06:15:00 -0800
 description: "Current Mile introduces Pathfinder Rewards, a free loyalty program for EV drivers with points, four tiers and one base charging rate for every guest."
 image: /assets/images/pathfinder-rewards-announcement.png
 ---

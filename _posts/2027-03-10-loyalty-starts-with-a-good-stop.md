@@ -1,12 +1,12 @@
 ---
 layout: post
-date: 2027-02-10 06:45:00 -0800
+date: 2027-03-10 06:45:00 -0800
 title: "Loyalty Starts with a Good Stop"
 subtitle: "We're building a loyalty program for EV drivers. Here's what we want it to do, and what we decided it should never do."
 author: Zak Winnick
 category: blog
 description: "Why Current Mile is building Pathfinder Rewards, a free loyalty program for EV drivers, and what we decided it should never do."
-image: /assets/images/blog2027-02-10.png
+image: /assets/images/blog2027-03-10.png
 ---
 
 ## The Second Visit
