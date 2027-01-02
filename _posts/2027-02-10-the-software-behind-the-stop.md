@@ -53,7 +53,7 @@ Wayfinder starts much earlier, before there's a site at all.
 
 Type in a city and it suggests up to five places to look first. It estimates where EV drivers who can't charge at home live and work. It also estimates how many long road trips pass nearby and how much charging those cars will need. Then it accounts for the fast chargers that are already there. You can check a single address the same way, anywhere in the 50 states and Washington, D.C.
 
-We use it to decide where to look, and we're careful not to ask it for more than that. Wayfinder isn't a revenue forecast, and it hasn't been tested against real charger usage. It doesn't count shoppers, fleets or people who don't commute.
+We use it to decide where to look, and we're careful not to ask it for more than that. Wayfinder isn't a revenue forecast, and it hasn't been tested against real charger usage. It shows fleet and private chargers, but it doesn't estimate how much charging fleets need.
 
 There's plenty it can't see. It doesn't know whether a corner feels comfortable after dark, whether there's a good cup of coffee next door or whether the owner would like to have us. Wayfinder can tell us which corner deserves a visit. Somebody still has to go and stand on it.
 
