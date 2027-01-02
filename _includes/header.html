@@ -30,7 +30,7 @@
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }} - Press Releases" href="{{ '/feed-press.xml' | absolute_url }}">
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }} - Case Studies" href="{{ '/feed-case-studies.xml' | absolute_url }}">
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }} - Blog" href="{{ '/feed-blog.xml' | absolute_url }}">
-  {% if site.analytics.enabled %}<script src="https://tinylytics.app/embed/{{ site.analytics.tinylytics_id }}.js" defer></script>{% endif %}
+  {% if site.analytics.enabled %}<script defer src="https://tinylytics.app/js/script.js" data-site="{{ site.analytics.tinylytics_id }}"></script>{% endif %}
 </head>
 <body>
 <a class="skip" href="#main-content">Skip to content</a>
